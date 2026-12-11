@@ -17,8 +17,7 @@
 <br>
 
 <p align="center">
-  i make roblox games, bots, and whatever else sounds fun<br>
-  <a href="https://orqz.info">orqz.info</a> · <a href="https://orqz.info/onGamez">onGamez</a>
+  i make roblox games, bots, and whatever else sounds fun
 </p>
 
 <br>
